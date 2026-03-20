@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="wedding.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <p>Save The Date</p>
+        <h1>Liya & Mikias </h1>
+        <p>May 21 , 2026</p>
+    </div>
+  
+
+    <div class="countdown-container">
+        <h2>Counting Down the Days</h2>
+        <div class="timer">
+            <div class="timer-box"><span id="days">00</span>Days</div>
+            <div class="timer-box"><span id="hours">00</span>Hrs</div>
+            <div class="timer-box"><span id="minutes">00</span>Min</div>
+            <div class="timer-box"><span id="seconds">00</span>Sec</div>
+        </div>
+    </div>
+
+    
+    <section id ="story">
+        <h2>Our Love Story</h2>
+      <p style="max-width: 800px; margin: 0 auto; color: #666;">
+        የድካምህን ፍሬ ትመገባለህ ምስጉን ነህ መልካምም
+ይሆንልሃል :: ሚስትህም በቤትህ እልፍኝ ውስጥ እንደሚያፈራ ወይን ናት ልጆችህ በማእድ ዙሪያ እንደ ወይራ ቡቃያ ናቸዉ:: "  
+         <p>መዘ 127:2-3</p>
+        </p>
+        
+    <div class="slides">
+        <img class ="slide" src="image/1.jpg"id="1" alt="">
+        <img class="slide"  src="image/3.jpg"id="1">
+        <img class="slide"  src="image/4.jpg"id="1">
+        <img class="slide"  src="image/5.jpg"id="1">
+        <img class="slide"  src="image/6.jpg"id="1">
+        <img class="slide"  src="image/7.jpg"id="1">
+    </div>
+    </div>
+              <button class="prev" onclick="prev()">&#10094;</button>
+              <button  class="next" onclick="next()">&#10095;</button>
+<br>
+    </div> 
+</section>
+
+
+    <section id="details" style="background-color: #f9f9f9;">
+        <h2>The Big Day</h2>
+        <div class="details-grid">
+            <div class="card">
+                <h3>Ceremony</h3>
+                <p>7:00 PM</p>
+                <p>Pissia Yohannes church  </p>
+                 <p>lunch </p>
+            </div>
+           
+        </div>
+    </section>
+
+    
+    <section id="rsvp">
+        <h2>Will You Attend?</h2>
+        <div class="rsvp-form">
+            <form id="weddingForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="attendance">Will you be attending?</label>
+                    <select id="attendance">
+                        <option value="yes">Yes, I'll be there!</option>
+                        <option value="no">Sorry, I can't make it</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" min="1" max="5" value="1">
+                </div>
+                <button type="submit">Send RSVP</button>
+            </form>
+            <div id="responseMessage" style="display:none; text-align:center; margin-top:20px; color: var(--primary);">
+                Thank you! Your RSVP has been received.
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align:center; font-size: 0.9rem; color: #888;">
+        &copy; 2026 Liya & Mikias's Wedding. Built with love.
+    </footer>
+    <script src="wedding.js"></script>
+</body>
+</html>
